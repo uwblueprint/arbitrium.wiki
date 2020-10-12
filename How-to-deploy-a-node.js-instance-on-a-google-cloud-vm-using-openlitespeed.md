@@ -2,6 +2,7 @@
 
 * Deploy cloud solution (lite speed)
 * Shh in and make sure your domain points there. Set up cert before anything else
+* The webroot for the cert is /usr/local/lsws/Example/html
 * /usr/local/lsws is where the files are
 * Clone your repo
 * Add secrets
