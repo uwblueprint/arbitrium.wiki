@@ -3,8 +3,8 @@ https://qa.cookiemonsterdata.com/
 
 # Frontend
 
-1. REACT_APP_SERVER_QA="https://qa.cookiemonsterdata.com"
-2. Set REACT_APP_NODE_ENV="qa"
+1. Set `REACT_APP_SERVER_QA="https://qa.cookiemonsterdata.com"`
+2. Set `REACT_APP_NODE_ENV="qa"`
 3. run `scripts/deployQA.sh"
 
 # Backend
